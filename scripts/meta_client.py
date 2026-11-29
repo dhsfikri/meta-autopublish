@@ -397,13 +397,58 @@ def publish_to_instagram(ig_id: str, page_token: str, image_urls: list[str], cap
     )
 
 
+def set_facebook_video_thumbnail(
+    video_id: str,
+    page_token: str,
+    cover_url: str,
+) -> dict:
+    """Download cover_url (PNG/JPG) and upload it as the preferred custom thumbnail on a Facebook Reel/Video."""
+    import uuid as _uuid
+
+    # Poll briefly until FB video is ready to accept custom thumbnails (max ~90s)
+    for _ in range(18):
+        st = graph_request_safe("GET", video_id, page_token, params={"fields": "status"})
+        vstat = ((st or {}).get("status") or {}).get("video_status")
+        if vstat == "ready":
+            break
+        time.sleep(5)
+
+    with urllib.request.urlopen(cover_url, timeout=60) as r:
+        img_bytes = r.read()
+        content_type = r.headers.get_content_type() or "image/png"
+
+    ext = ".jpg" if "jpeg" in content_type or cover_url.lower().endswith((".jpg", ".jpeg")) else ".png"
+    boundary = f"----MetaThumbBoundary{_uuid.uuid4().hex}"
+    body = b"".join(
+        [
+            f'--{boundary}\r\nContent-Disposition: form-data; name="access_token"\r\n\r\n{page_token}\r\n'.encode(),
+            f'--{boundary}\r\nContent-Disposition: form-data; name="is_preferred"\r\n\r\ntrue\r\n'.encode(),
+            f'--{boundary}\r\nContent-Disposition: form-data; name="source"; filename="cover{ext}"\r\nContent-Type: {content_type}\r\n\r\n'.encode(),
+            img_bytes,
+            f"\r\n--{boundary}--\r\n".encode(),
+        ]
+    )
+    req = urllib.request.Request(
+        f"{GRAPH_BASE}/{video_id}/thumbnails",
+        data=body,
+        headers={
+            "Content-Type": f"multipart/form-data; boundary={boundary}",
+            "Accept": "application/json",
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=90) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
 def publish_reel_to_facebook(
     page_id: str,
     page_token: str,
     video_url: str,
     caption: str,
+    cover_url: str | None = None,
 ) -> dict:
-    """Publish a Reel to Facebook Page via Meta Graph API video_reels 3-step hosted URL flow."""
+    """Publish a Reel to Facebook Page via Meta Graph API video_reels 3-step hosted URL flow + custom thumbnail."""
     start = graph_request(
         "POST",
         f"{page_id}/video_reels",
@@ -445,6 +490,11 @@ def publish_reel_to_facebook(
         },
     )
     finish["video_id"] = video_id
+    if cover_url:
+        try:
+            finish["thumbnail"] = set_facebook_video_thumbnail(video_id, page_token, cover_url)
+        except Exception as te:
+            finish["thumbnail_error"] = str(te)
     return finish
 
 
@@ -487,7 +537,7 @@ def publish_reel_to_instagram(
     )
 
 
-def publish_story_to_instagram(
+def publish_video_story_to_instagram(
     ig_id: str,
     page_token: str,
     video_url: str,
@@ -520,7 +570,7 @@ def publish_story_to_instagram(
     )
 
 
-def publish_story_to_facebook(
+def publish_video_story_to_facebook(
     page_id: str,
     page_token: str,
     video_url: str,
@@ -578,7 +628,13 @@ def cmd_publish_reel(args: argparse.Namespace) -> None:
     caption = pathlib.Path(args.caption_file).read_text(encoding="utf-8").strip() if args.caption_file else args.caption
     results = {}
     if not args.ig_only:
-        results["facebook"] = publish_reel_to_facebook(page_id, page_token, args.video_url, caption)
+        results["facebook"] = publish_reel_to_facebook(
+            page_id,
+            page_token,
+            args.video_url,
+            caption,
+            cover_url=args.cover_url,
+        )
     if not args.fb_only:
         if not ig_id:
             print("WARNING: Tiada IG Business Account dipautkan, langkau IG.", file=sys.stderr)
