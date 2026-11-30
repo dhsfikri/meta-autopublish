@@ -345,7 +345,7 @@
     {
       "id": "w1-09-mon-am",
       "scheduled_at": "2026-11-30T09:00:00+08:00",
-      "status": "pending",
+      "status": "published",
       "format": "carousel",
       "pillar": "Nilai",
       "theme": "iconic_light",
@@ -355,7 +355,24 @@
         "https://res.cloudinary.com/qwpwajil/image/upload/v1795664736/meta-auto/sir-dharma-syamim/week1-iconic/w1-09-mon-am/ouuhcsuyl8vbakmxa6ct.jpg",
         "https://res.cloudinary.com/qwpwajil/image/upload/v1795664738/meta-auto/sir-dharma-syamim/week1-iconic/w1-09-mon-am/yxb5ryvjol8smdjbufaf.jpg",
         "https://res.cloudinary.com/qwpwajil/image/upload/v1795664740/meta-auto/sir-dharma-syamim/week1-iconic/w1-09-mon-am/lcvbpsthpx7jqesiiv3i.jpg"
-      ]
+      ],
+      "published_at": "2026-11-30T09:15:33+08:00",
+      "meta_result": {
+        "facebook": {
+          "id": "111701606844448_1736836535119506",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18122742259956905"
+        },
+        "facebook_story": {
+          "success": true,
+          "post_id": "3258948520964436"
+        },
+        "instagram_story": {
+          "id": "18114523709220787"
+        }
+      }
     },
     {
       "id": "w1-10-mon-pm",
