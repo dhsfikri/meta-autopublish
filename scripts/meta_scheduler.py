@@ -122,10 +122,12 @@ def run_scheduler(brand: str, dry_run: bool = False, env_path: pathlib.Path | No
                         except (SystemExit, Exception) as se:
                             result["instagram_story_error"] = str(se)
             else:
+                fb_urls = post.get("fb_image_urls") or image_urls
+                ig_urls = post.get("ig_image_urls") or image_urls
                 if not post.get("ig_only"):
-                    result["facebook"] = meta_client.publish_to_facebook(pid, ptoken, image_urls, caption)
+                    result["facebook"] = meta_client.publish_to_facebook(pid, ptoken, fb_urls, caption)
                 if not post.get("fb_only") and ig_id:
-                    result["instagram"] = meta_client.publish_to_instagram(ig_id, ptoken, image_urls, caption)
+                    result["instagram"] = meta_client.publish_to_instagram(ig_id, ptoken, ig_urls, caption)
 
                 # Auto-publish Slide 1 as a seamless 9:16 Story to both FB Page & IG (default: True)
                 if post.get("share_to_story", True):
