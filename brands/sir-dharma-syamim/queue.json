@@ -843,7 +843,7 @@
     {
       "id": "w2-10-mon-pm",
       "scheduled_at": "2026-12-07T20:30:00+08:00",
-      "status": "pending",
+      "status": "published",
       "format": "carousel",
       "pillar": "Trust",
       "theme": "iconic_light",
@@ -855,12 +855,29 @@
         "https://res.cloudinary.com/qwpwajil/image/upload/v1796138693/meta-auto/sir-dharma-syamim/week2/w2-10-mon-pm/esa47tegfhfhdqutyapt.jpg",
         "https://res.cloudinary.com/qwpwajil/image/upload/v1796138695/meta-auto/sir-dharma-syamim/week2/w2-10-mon-pm/xnj24srmhyfvad7nikao.jpg",
         "https://res.cloudinary.com/qwpwajil/image/upload/v1796138698/meta-auto/sir-dharma-syamim/week2/w2-10-mon-pm/dkpbhppe5yl20p2ttnfs.jpg"
-      ]
+      ],
+      "published_at": "2026-12-08T09:51:31+08:00",
+      "meta_result": {
+        "facebook": {
+          "id": "111701606844448_1746839224119237",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17975123390962151"
+        },
+        "facebook_story": {
+          "success": true,
+          "post_id": "29585194934430615"
+        },
+        "instagram_story": {
+          "id": "18000016548102810"
+        }
+      }
     },
     {
       "id": "w2-11-tue-am",
       "scheduled_at": "2026-12-08T09:00:00+08:00",
-      "status": "pending",
+      "status": "published",
       "format": "carousel",
       "pillar": "Nilai",
       "theme": "iconic_light",
@@ -872,7 +889,24 @@
         "https://res.cloudinary.com/qwpwajil/image/upload/v1796138703/meta-auto/sir-dharma-syamim/week2/w2-11-tue-am/a5sjgyjxnvrrlpzbkpxw.jpg",
         "https://res.cloudinary.com/qwpwajil/image/upload/v1796138721/meta-auto/sir-dharma-syamim/week2/w2-11-tue-am/mxmblqh47ylntvpdlkjq.jpg",
         "https://res.cloudinary.com/qwpwajil/image/upload/v1796138723/meta-auto/sir-dharma-syamim/week2/w2-11-tue-am/rtd5a2dmbzo4a6rgyr3d.jpg"
-      ]
+      ],
+      "published_at": "2026-12-08T09:52:24+08:00",
+      "meta_result": {
+        "facebook": {
+          "id": "111701606844448_1746840157452477",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18073672034685401"
+        },
+        "facebook_story": {
+          "success": true,
+          "post_id": "2890050661373946"
+        },
+        "instagram_story": {
+          "id": "18114738308351243"
+        }
+      }
     },
     {
       "id": "w2-12-tue-pm",
