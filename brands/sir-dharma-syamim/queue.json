@@ -948,7 +948,7 @@
     {
       "id": "w2-13-wed-am",
       "scheduled_at": "2026-12-09T09:00:00+08:00",
-      "status": "pending",
+      "status": "published",
       "format": "carousel",
       "pillar": "Trust",
       "theme": "iconic_light",
@@ -963,7 +963,24 @@
       ],
       "fb_image_urls": [
         "https://res.cloudinary.com/qwpwajil/image/upload/v1796699964/meta-auto/sir-dharma-syamim/week2-editorial/w2-13-wed-am/wukebald7o51g10v7tko.jpg"
-      ]
+      ],
+      "published_at": "2026-12-09T19:08:12+08:00",
+      "meta_result": {
+        "facebook": {
+          "id": "1748793193923840",
+          "post_id": "111701606844448_1748793227257170"
+        },
+        "instagram": {
+          "id": "17916409239482192"
+        },
+        "facebook_story": {
+          "success": true,
+          "post_id": "1815701090559702"
+        },
+        "instagram_story": {
+          "id": "18081319322757850"
+        }
+      }
     },
     {
       "id": "w2-14-wed-pm",
