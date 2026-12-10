@@ -985,7 +985,7 @@
     {
       "id": "w2-14-wed-pm",
       "scheduled_at": "2026-12-09T20:30:00+08:00",
-      "status": "pending",
+      "status": "published",
       "format": "carousel",
       "pillar": "Soft-Sell",
       "theme": "iconic_dark",
@@ -1000,7 +1000,24 @@
       ],
       "fb_image_urls": [
         "https://res.cloudinary.com/qwpwajil/image/upload/v1796699992/meta-auto/sir-dharma-syamim/week2-editorial/w2-14-wed-pm/zcxqtqm8fsufivaqphqc.jpg"
-      ]
+      ],
+      "published_at": "2026-12-10T09:43:46+08:00",
+      "meta_result": {
+        "facebook": {
+          "id": "1749667197169773",
+          "post_id": "111701606844448_1749667230503103"
+        },
+        "instagram": {
+          "id": "18111493895347618"
+        },
+        "facebook_story": {
+          "success": true,
+          "post_id": "2055687505097571"
+        },
+        "instagram_story": {
+          "id": "18158416414555409"
+        }
+      }
     }
   ]
 }
