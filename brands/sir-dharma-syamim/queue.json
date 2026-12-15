@@ -1057,7 +1057,7 @@
     {
       "id": "w3-02-mon-pm",
       "scheduled_at": "2026-12-14T20:30:00+08:00",
-      "status": "pending",
+      "status": "published",
       "theme": "iconic_dark",
       "archetype": "minimal_editorial_4x5_checkerboard",
       "share_to_story": true,
@@ -1070,12 +1070,29 @@
       ],
       "fb_image_urls": [
         "https://res.cloudinary.com/qwpwajil/image/upload/v1797171178/meta-auto/sir-dharma-syamim/week3/w3-02-mon-pm/bna07twonp9zznjfxz5f.jpg"
-      ]
+      ],
+      "published_at": "2026-12-15T16:33:11+08:00",
+      "meta_result": {
+        "facebook": {
+          "id": "1756268506509642",
+          "post_id": "111701606844448_1756268536509639"
+        },
+        "instagram": {
+          "id": "18160044298495404"
+        },
+        "facebook_story": {
+          "success": true,
+          "post_id": "1691843779048361"
+        },
+        "instagram_story": {
+          "id": "18123937412057528"
+        }
+      }
     },
     {
       "id": "w3-03-tue-am",
       "scheduled_at": "2026-12-15T09:00:00+08:00",
-      "status": "pending",
+      "status": "published",
       "theme": "iconic_light",
       "archetype": "minimal_editorial_4x5_checkerboard",
       "share_to_story": true,
@@ -1088,7 +1105,24 @@
       ],
       "fb_image_urls": [
         "https://res.cloudinary.com/qwpwajil/image/upload/v1797171190/meta-auto/sir-dharma-syamim/week3/w3-03-tue-am/zdvi4bt1suvkw9otbzqt.jpg"
-      ]
+      ],
+      "published_at": "2026-12-15T16:34:07+08:00",
+      "meta_result": {
+        "facebook": {
+          "id": "1756269413176218",
+          "post_id": "111701606844448_1756269433176216"
+        },
+        "instagram": {
+          "id": "17995617891096171"
+        },
+        "facebook_story": {
+          "success": true,
+          "post_id": "30242753455322679"
+        },
+        "instagram_story": {
+          "id": "18672068557000273"
+        }
+      }
     },
     {
       "id": "w3-04-tue-pm",
