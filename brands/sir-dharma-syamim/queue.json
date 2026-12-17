@@ -1267,7 +1267,7 @@
     {
       "id": "w3-08-thu-pm",
       "scheduled_at": "2026-12-17T20:30:00+08:00",
-      "status": "pending",
+      "status": "published",
       "theme": "iconic_dark",
       "archetype": "minimal_editorial_4x5_checkerboard",
       "share_to_story": true,
@@ -1280,7 +1280,24 @@
       ],
       "fb_image_urls": [
         "https://res.cloudinary.com/qwpwajil/image/upload/v1797171267/meta-auto/sir-dharma-syamim/week3/w3-08-thu-pm/hox29dzhpom6fo4s01gh.jpg"
-      ]
+      ],
+      "published_at": "2026-12-18T00:53:55+08:00",
+      "meta_result": {
+        "facebook": {
+          "id": "1759161356220357",
+          "post_id": "111701606844448_1759161386220354"
+        },
+        "instagram": {
+          "id": "17919255828516196"
+        },
+        "facebook_story": {
+          "success": true,
+          "post_id": "1743731707407191"
+        },
+        "instagram_story": {
+          "id": "18003963863823154"
+        }
+      }
     },
     {
       "id": "w3-09-fri-am",
