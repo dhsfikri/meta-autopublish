@@ -1,0 +1,1334 @@
+[
+  {
+    "id": "g1-01-day1-am",
+    "grid_pos": 9,
+    "scheduled_at": "2026-12-31T09:00:00+08:00",
+    "pillar": "Nilai (WhatsApp Closing)",
+    "cover_style": "bw_phone_coffee",
+    "asset": "phone_coffee",
+    "kicker": "NOTA CLOSING #01",
+    "hook_top": "CUSTOMER TANYA HARGA,",
+    "hook_highlight": "LEPAS TU SENYAP?",
+    "sub_tag": "JANGAN TERUS BAGI DISKAUN",
+    "fb_points": [
+      [
+        "01",
+        "Harga keluar terlalu awal",
+        "Prospek belum nampak nilai produk, terus banding dengan yang paling murah."
+      ],
+      [
+        "02",
+        "Tanya 1 soalan dulu",
+        "Fahamkan situasi & masalah sebenar prospek sebelum sebut nombor."
+      ],
+      [
+        "03",
+        "Bantu pilih, bukan paksa",
+        "Bila prospek rasa difahami, soalan harga jatuh nombor dua."
+      ]
+    ],
+    "slides": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "point",
+        "num": "01",
+        "badge": "PUNCA UTAMA",
+        "title": "HARGA KELUAR TERLALU AWAL",
+        "body": "Bila prospek tanya 'berapa harga?', ramai terus hantar senarai harga. Akibatnya dia nilai kita semata-mata pada angka.",
+        "note": "Tahan 30 saat dulu."
+      },
+      {
+        "type": "point",
+        "num": "02",
+        "badge": "LANGKAH BETUL",
+        "title": "TANYA 1 SOALAN RINGKAS",
+        "body": "Contoh: 'Untuk kegunaan sendiri atau hadiah, cik? Nak saya cadangkan pakej yang paling sesuai.'",
+        "note": "Nampak ikhlas nak bantu."
+      },
+      {
+        "type": "point",
+        "num": "03",
+        "badge": "KESANNYA",
+        "title": "HARGA JADI NOMBOR DUA",
+        "body": "Bila prospek rasa kita faham masalah dia, dia lebih terbuka nak dengar cadangan dan buat keputusan.",
+        "note": "Adab dulu, baru duit."
+      },
+      {
+        "type": "cta",
+        "title": "SIMPAN SKRIP INI SEBELUM BALAS WHATSAPP PAGI NI.",
+        "cta": "Komen 'HARGA' atau DM 'BISNES' untuk panduan skrip penuh."
+      }
+    ],
+    "caption": "Customer dah tanya harga di WhatsApp, lepas tu terus senyap?\n\nSelalunya bukan sebab produk kita terlalu mahal. Tapi sebab harga keluar terlalu awal sebelum prospek sempat rasa kita faham masalah dia.\n\nCuba tahan 30 saat hari ini. Sebelum sebut harga, tanya satu soalan ringkas untuk faham situasi sebenar prospek.\n\nSimpan nota ini supaya senang rujuk masa balas WhatsApp pagi ni.\n\n#SirDharma #AdabClosing #TipsSales #ClosingWhatsApp #UsahawanMalaysia"
+  },
+  {
+    "id": "g1-02-day1-pm1",
+    "grid_pos": 8,
+    "scheduled_at": "2026-12-31T14:00:00+08:00",
+    "pillar": "Nilai (Tip AI Praktikal)",
+    "cover_style": "editorial_fade_top",
+    "asset": "team",
+    "kicker": "TIP AI BISNES #01",
+    "hook_top": "AI TULIS AYAT",
+    "hook_highlight": "MACAM ROBOT?",
+    "sub_tag": "bagi konteks dulu.",
+    "fb_points": [
+      [
+        "01",
+        "Elak prompt terlalu umum",
+        "Arahan pendek macam 'tulis kapsyen jualan' buat AI guna ayat klise & kaku."
+      ],
+      [
+        "02",
+        "Suap 3 info wajib",
+        "Siapa pembaca, apa masalah harian mereka, dan nada suara kita sendiri."
+      ],
+      [
+        "03",
+        "Guna gaya bahasa kita",
+        "Tambah contoh 2 ayat sebenar yang kita selalu guna dengan pelanggan."
+      ]
+    ],
+    "slides": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "point",
+        "num": "01",
+        "badge": "SILAP BIASA",
+        "title": "ARAHAN TERLALU UMUM",
+        "body": "Bila kita cuma tulis 'buatkan iklan produk X', AI akan teka sendiri dan keluar ayat terjemahan yang berbunga-bunga.",
+        "note": "Pembaca terus cam itu AI."
+      },
+      {
+        "type": "point",
+        "num": "02",
+        "badge": "FORMULA KONTEKS",
+        "title": "SUAP 3 INFO INI DULU",
+        "body": "1) Siapa prospek kita. 2) Situasi sebenar mereka hari ini. 3) Apa tindakan kecil yang kita nak mereka buat.",
+        "note": "Lagi spesifik, lagi tajam."
+      },
+      {
+        "type": "point",
+        "num": "03",
+        "badge": "RAHSIA NADA",
+        "title": "BAGI CONTOH AYAT SENDIRI",
+        "body": "Tampal 1-2 perenggan tulisan lama kita dan suruh AI ikut rentak bahasa Malaysia perbualan yang sama.",
+        "note": "Baru ada jiwa manusia."
+      },
+      {
+        "type": "cta",
+        "title": "NAK KONTEN AI YANG TAK KAKU? MULA DENGAN KONTEKS.",
+        "cta": "Save post ini untuk rujukan tulis kapsyen petang ni."
+      }
+    ],
+    "caption": "Ramai kata jawapan AI selalu terlalu umum dan senang sangat orang cam itu tulisan mesin.\n\nBeza antara hasil biasa dengan hasil yang tajam terletak pada satu perkara: konteks.\n\nSebelum suruh AI menulis, beritahu dulu siapa prospek anda, apa masalah sebenar mereka, dan tampal satu contoh ayat anda sendiri sebagai rujukan nada.\n\nSave nota ini supaya kerja tulis kapsyen petang ni jadi lebih laju dan natural.\n\n#SirDharma #TipAIBisnes #UsahawanMalaysia #CopywritingMalaysia"
+  },
+  {
+    "id": "g1-03-day1-pm2",
+    "grid_pos": 7,
+    "scheduled_at": "2026-12-31T20:30:00+08:00",
+    "pillar": "Trust (Refleksi Bisnes)",
+    "cover_style": "notebook_sticky",
+    "asset": "notebook",
+    "kicker": "REFLEKSI MALAM",
+    "hook_top": "LEBIH BANYAK SAPAAN,",
+    "hook_highlight": "LEBIH DEKAT REZEKI.",
+    "sub_tag": "ADAB DULU, BARU DUIT.",
+    "fb_points": [
+      [
+        "01",
+        "Jangan tunggu mood rajin",
+        "Semangat selalu datang selepas kita mula buat langkah pertama."
+      ],
+      [
+        "02",
+        "Sapa 5 pelanggan lama",
+        "Mereka dah kenal dan percaya kita, jauh lebih mudah daripada mula dari kosong."
+      ],
+      [
+        "03",
+        "Jaga hati manusia",
+        "Pelanggan mungkin lupa harga, tapi mereka ingat bagaimana kita layan mereka."
+      ]
+    ],
+    "slides": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "point",
+        "num": "01",
+        "badge": "REALITI HARIAN",
+        "title": "JUALAN TAK BERLAKU DALAM DIAM",
+        "body": "Kadang produk dah bagus, poster dah siap, tapi kita lupa buat kerja paling asas: menyapa manusia di WhatsApp.",
+        "note": "Konsisten kalahkan bakat."
+      },
+      {
+        "type": "point",
+        "num": "02",
+        "badge": "TINDAKAN KECIL",
+        "title": "MULA DENGAN 5 ORANG LAMA",
+        "body": "Tanya khabar pelanggan yang pernah beli 2-3 bulan lepas tanpa terus hantar iklan. Sekadar ambil berat.",
+        "note": "Hangatkan semula hubungan."
+      },
+      {
+        "type": "point",
+        "num": "03",
+        "badge": "PRINSIP TERAS",
+        "title": "JAGA ADAB SETIAP MESEJ",
+        "body": "Di sebalik setiap nombor telefon ada manusia. Layani mereka macam tetamu, insya-Allah rezeki tak salah alamat.",
+        "note": "Adab dulu, baru duit."
+      },
+      {
+        "type": "cta",
+        "title": "TUTUP TAHUN DENGAN NIAT BANTU LEBIH RAMAI ORANG.",
+        "cta": "Kongsikan nota ini dengan team sales anda malam ni."
+      }
+    ],
+    "caption": "Penghujung tahun begini, ramai sibuk kejar target sampai lupa perkara paling asas dalam bisnes: menyapa manusia dengan ikhlas.\n\nPelanggan mungkin akan lupa berapa ringgit mereka bayar hari ini, tapi mereka akan ingat sampai bila-bila bagaimana kita buat mereka rasa.\n\nEsok pagi, pilih 5 pelanggan lama dan tanya khabar mereka tanpa terus hantar iklan.\n\n#SirDharma #AdabClosing #RefleksiBisnes #UsahawanMalaysia"
+  },
+  {
+    "id": "g1-04-day2-am",
+    "grid_pos": 6,
+    "scheduled_at": "2027-01-01T09:00:00+08:00",
+    "pillar": "Nilai (Psikologi Komunikasi)",
+    "cover_style": "bw_founder_editorial",
+    "asset": "founder",
+    "kicker": "PSIKOLOGI WHATSAPP",
+    "hook_top": "MESEJ 'OK.' BUAT PROSPEK",
+    "hook_highlight": "RASA AWAK MARAH.",
+    "sub_tag": "TEKS TIADA NADA SUARA",
+    "fb_points": [
+      [
+        "01",
+        "Otak baca teks ikut emosi",
+        "Bila balas sepatah dengan noktah, prospek mudah tafsir sebagai dingin atau menyampah."
+      ],
+      [
+        "02",
+        "Tambah 2-3 patah kata lembut",
+        "Tukar 'Ok.' kepada 'Baik cik, terima kasih maklumkan ya.'"
+      ],
+      [
+        "03",
+        "Nada mesra buka pintu closing",
+        "Prospek rasa selesa untuk tanya soalan susulan tanpa rasa segan."
+      ]
+    ],
+    "slides": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "point",
+        "num": "01",
+        "badge": "PSIKOLOGI TEKS",
+        "title": "TEKS TIADA NADA & EKSPRESI",
+        "body": "Dalam WhatsApp, prospek tak nampak senyuman kita. Bila kita balas 'Ok.' atau 'Dah.', otak dia automatik isi dengan nada keras.",
+        "note": "Kecil tapi besar kesannya."
+      },
+      {
+        "type": "point",
+        "num": "02",
+        "badge": "CONTOH TUKAR",
+        "title": "SEPATUTNYA MACAM NI",
+        "body": "Daripada balas 'Ok.', cuba tukar ke: 'Baik cik, noted ya. Kalau ada apa-apa nak tanya nanti, beritahu saja.'",
+        "note": "Lagi tenang dibaca."
+      },
+      {
+        "type": "point",
+        "num": "03",
+        "badge": "KESAN JANGKA PANJANG",
+        "title": "PROSPEK RASA SELAMAT",
+        "body": "Bila komunikasi kita lembut dan jelas, prospek tak takut kena paksa — dan lebih senang datang balik bila dah sedia.",
+        "note": "Selesa = Percaya."
+      },
+      {
+        "type": "cta",
+        "title": "JAGA NADA DALAM SETIAP BALASAN WHATSAPP HARI INI.",
+        "cta": "Save nota ini untuk rujukan team sales anda."
+      }
+    ],
+    "caption": "Pernah tak awak dapat mesej 'Ok.' atau 'Dah.' daripada seseorang, terus rasa macam dia tengah marah?\n\nDalam komunikasi teks, prospek tak nampak mimik muka dan tak dengar nada suara kita. Ayat sepatah dengan noktah mudah disalah tafsir sebagai dingin.\n\nTambah 2-3 patah perkataan yang lembut supaya perbualan rasa lebih mesra dan selamat.\n\n#SirDharma #AdabClosing #PsikologiKomunikasi #TipsWhatsApp"
+  },
+  {
+    "id": "g1-05-day2-pm1",
+    "grid_pos": 5,
+    "scheduled_at": "2027-01-01T14:00:00+08:00",
+    "pillar": "Soft-Sell (Framework)",
+    "cover_style": "pink_typewriter",
+    "asset": "v2_typewriter",
+    "kicker": "ADAB CLOSING #05",
+    "hook_top": "CLOSING",
+    "hook_highlight": "BUKAN PAKSA.",
+    "sub_tag": "DENGAR. FAHAM. BANTU.",
+    "fb_points": [
+      [
+        "01",
+        "Dengar 70%, cakap 30%",
+        "Biar prospek cerita masalah dia dulu sebelum kita cadangkan solusi."
+      ],
+      [
+        "02",
+        "Susun struktur perbualan",
+        "Sapa mesra -> Gali keperluan -> Cadang ikut bajet -> Follow up beradab."
+      ],
+      [
+        "03",
+        "Team kerja lebih tenang",
+        "Bila ada skrip & framework jelas, tak perlu ayat manis yang meletihkan."
+      ]
+    ],
+    "slides": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "point",
+        "num": "01",
+        "badge": "SALAH FAHAM",
+        "title": "INGAT TOP SALES KENA DESAK?",
+        "body": "Cara memaksa mungkin dapat satu jualan hari ini, tapi pelanggan serik dan takkan rekomen kita pada sesiapa.",
+        "note": "Penat kejar setiap hari."
+      },
+      {
+        "type": "point",
+        "num": "02",
+        "badge": "FORMULA 70/30",
+        "title": "DENGAR 70%, CAKAP 30%",
+        "body": "Bila kita beri ruang prospek cerita, dia sendiri yang akan tunjukkan sebab kenapa dia perlukan produk kita.",
+        "note": "Prospek rasa dihargai."
+      },
+      {
+        "type": "point",
+        "num": "03",
+        "badge": "STRUKTUR JELAS",
+        "title": "ADA RANGKA, HATI TENANG",
+        "body": "Dalam bengkel bersama team sales, rangka perbualan yang betul bantu mereka close dengan konsisten tanpa rasa bersalah.",
+        "note": "Sistem + Adab."
+      },
+      {
+        "type": "cta",
+        "title": "NAK SUSUN SKRIP & ADAB CLOSING UNTUK TEAM SALES ANDA?",
+        "cta": "DM 'BISNES' sekarang untuk info panduan & skrip lengkap."
+      }
+    ],
+    "caption": "Ramai sangka nak jadi top sales kena pandai bercakap laju dan tekan prospek sampai transfer.\n\nHakikatnya, orang memang suka membeli — cuma mereka tak suka rasa dipaksa.\n\nBila kita guna struktur perbualan yang betul dan fokus bantu prospek buat keputusan yang tepat, kerja closing jadi jauh lebih tenang.\n\nNak susun skrip closing yang kemas untuk diri sendiri atau team? DM 'BISNES' sekarang.\n\n#SirDharma #AdabClosing #StrategiBisnes #TeamSales #UsahawanMalaysia"
+  },
+  {
+    "id": "g1-06-day2-pm2",
+    "grid_pos": 4,
+    "scheduled_at": "2027-01-01T20:30:00+08:00",
+    "pillar": "Nilai (Team Sales)",
+    "cover_style": "lime_folders",
+    "asset": "v2_folders",
+    "kicker": "KEPIMPINAN TEAM",
+    "hook_top": "TEAM SALES TAK MALAS.",
+    "hook_highlight": "MEREKA CUMA KELIRU.",
+    "sub_tag": "TIADA SKRIP • TAKUT SALAH • KENA BLUETICK",
+    "fb_points": [
+      [
+        "01",
+        "Punca prestasi jatuh",
+        "Jarang sebab staf malas, selalunya sebab tak tahu nak jawab bila prospek bagi alasan."
+      ],
+      [
+        "02",
+        "Semak cara kita tegur",
+        "Soalan pagi yang membina beri arah, bukan sekadar tanya 'berapa sales hari ni?'"
+      ],
+      [
+        "03",
+        "Sediakan bank jawapan",
+        "Kumpul 10 soalan paling kerap ditanya prospek & tulis jawapan standard untuk team."
+      ]
+    ],
+    "slides": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "point",
+        "num": "01",
+        "badge": "DIAGNOSIS",
+        "title": "KENAPA TEAM JADI PERLAHAN?",
+        "body": "Hari-hari kena bluetick dan rejection tanpa panduan jelas akan buat sesiapa pun cepat tawar hati dan hilang rentak.",
+        "note": "Bukan isu malas."
+      },
+      {
+        "type": "point",
+        "num": "02",
+        "badge": "TINDAKAN FOUNDER",
+        "title": "BINA BANK JAWAPAN TEAM",
+        "body": "Senaraikan 5 alasan paling biasa (mahal, fikir dulu, tanya pasangan) dan sediakan skrip balasan yang beradab.",
+        "note": "Team terus yakin balas."
+      },
+      {
+        "type": "point",
+        "num": "03",
+        "badge": "BUDAYA PAGI",
+        "title": "TANYA AKTIVITI, BUKAN TARGET SAJA",
+        "body": "Pantau berapa prospek disapa & difollow-up setiap hari. Bila aktiviti terjaga, angka jualan akan ikut naik.",
+        "note": "Pimpin dengan jelas."
+      },
+      {
+        "type": "cta",
+        "title": "SIMPAN & BINCANG DENGAN TEAM SALES ANDA ESOK PAGI.",
+        "cta": "Komen 'TEAM' kalau anda nak lagi tip urus team sales."
+      }
+    ],
+    "caption": "Ramai founder pening bila team sales nampak makin perlahan walaupun produk bagus dan iklan jalan.\n\nSelalunya puncanya bukan sebab staf itu malas. Tapi sebab mereka tak ada panduan jelas nak jawab bila prospek mula senyap atau bagi alasan.\n\nBina satu bank jawapan ringkas untuk 5 soalan paling kerap ditanya prospek. Tengok perubahan keyakinan team anda minggu depan.\n\n#SirDharma #TeamSales #KepimpinanBisnes #AdabClosing #UsahawanMalaysia"
+  },
+  {
+    "id": "g1-07-day3-am",
+    "grid_pos": 3,
+    "scheduled_at": "2027-01-02T09:00:00+08:00",
+    "pillar": "Nilai (Tip AI Editor)",
+    "cover_style": "bw_laptop",
+    "asset": "laptop",
+    "kicker": "TIP AI BISNES #02",
+    "hook_top": "JANGAN SURUH AI",
+    "hook_highlight": "JADI PENULIS UTAMA.",
+    "sub_tag": "SURUH AI JADI EDITOR & PENGKRITIK",
+    "fb_points": [
+      [
+        "01",
+        "Tulis draf kasar dulu",
+        "Luah idea kita sendiri dalam 5 minit — biar bersepah, janji asli suara kita."
+      ],
+      [
+        "02",
+        "Minta AI kemaskan struktur",
+        "Suruh AI buang ayat meleret, susun poin, dan tajamkan hook pembukaan."
+      ],
+      [
+        "03",
+        "Kekalkan roh tulisan asal",
+        "Hasilnya laju macam mesin, tapi rasa dan kejujuran tetap 100% milik kita."
+      ]
+    ],
+    "slides": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "point",
+        "num": "01",
+        "badge": "CARA KAMI GUNA",
+        "title": "MULA DENGAN DRAF KASAR SENDIRI",
+        "body": "Tulis saja apa yang terlintas di kepala atau rekod voice note 1 minit. Jangan risau ayat tak cantik lagi.",
+        "note": "Idea asli paling mahal."
+      },
+      {
+        "type": "point",
+        "num": "02",
+        "badge": "PERANAN AI",
+        "title": "SURUH AI JADI EDITOR KETAT",
+        "body": "Guna prompt: 'Kemaskan tatabahasa dan susunan draf ini tanpa ubah maksud atau guna perkataan berbunga.'",
+        "note": "Jimat 70% masa."
+      },
+      {
+        "type": "point",
+        "num": "03",
+        "badge": "SEMAK AKHIR",
+        "title": "BACA KUAT SEKALI LALU",
+        "body": "Kalau ayat tu rasa janggal bila kita sebut sendiri depan cermin, betulkan sebelum tekan publish.",
+        "note": "Manusia tetap ketua."
+      },
+      {
+        "type": "cta",
+        "title": "CUBA TEKNIK 'AI SEBAGAI EDITOR' UNTUK POST ANDA HARI INI.",
+        "cta": "Save post ini supaya tak lupa prompt tadi."
+      }
+    ],
+    "caption": "Satu tip guna AI yang jarang orang buat, tapi inilah cara paling kerap kami guna setiap hari: jangan suruh AI jadi penulis utama — suruh AI jadi editor pertama kita.\n\nTulis draf kasar dengan idea dan pengalaman sendiri, kemudian minta AI kemaskan struktur dan tajamkan pembukaannya tanpa ubah suara kita.\n\nSave post ini dan cuba hari ni.\n\n#SirDharma #TipAIBisnes #ContentMarketing #UsahawanMalaysia"
+  },
+  {
+    "id": "g1-08-day3-pm1",
+    "grid_pos": 2,
+    "scheduled_at": "2027-01-02T14:00:00+08:00",
+    "pillar": "Nilai (Follow-Up)",
+    "cover_style": "lime_megaphone",
+    "asset": "v2_megaphone",
+    "kicker": "TEKNIK FOLLOW-UP",
+    "hook_top": "FOLLOW UP BUKAN",
+    "hook_highlight": "GANGGU ORANG.",
+    "sub_tag": "IA STRATEGI + KONSISTENSI",
+    "fb_points": [
+      [
+        "01",
+        "80% jualan selepas follow-up",
+        "Ramai prospek bukan tak nak beli, mereka cuma sibuk dan terlupa nak balas."
+      ],
+      [
+        "02",
+        "Elak ayat 'Cik jadi ke beli?'",
+        "Ayat ini buat prospek rasa tertekan dan terus mengelak."
+      ],
+      [
+        "03",
+        "Tanya perkembangan masalah",
+        "Ingatkan balik sebab asal dia PM dan tanya sama ada masalahnya dah selesai."
+      ]
+    ],
+    "slides": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "point",
+        "num": "01",
+        "badge": "FAKTA JUALAN",
+        "title": "PROSPEK SIBUK, BUKAN BENCI",
+        "body": "Kita sendiri pun selalu buka mesej masa tengah memandu atau kerja, lepas tu niat nak balas malam tapi terlupa.",
+        "note": "Jangan cepat sentap."
+      },
+      {
+        "type": "point",
+        "num": "02",
+        "badge": "AYAT SALAH",
+        "title": "ELAK TANYA 'JADI KE BELI?'",
+        "body": "Soalan ini fokus pada duit kita, bukan masalah dia. Tukar kepada sapaan yang ingatkan nilai.",
+        "note": "Tukar sudut pandang."
+      },
+      {
+        "type": "point",
+        "num": "03",
+        "badge": "SKRIP RINGKAS",
+        "title": "SUSUNAN 3 BARIS BERADAB",
+        "body": "'Salam cik, hari tu cik ada tanya pasal X untuk masalah Y. Masalah tu dah selesai ke atau masih cari solusi sesuai?'",
+        "note": "Lembut tapi berkesan."
+      },
+      {
+        "type": "cta",
+        "title": "BUKA SEMULA 10 CHAT LAMA PETANG NI GUNA AYAT INI.",
+        "cta": "Save & kongsikan dengan rakan bisnes anda."
+      }
+    ],
+    "caption": "Kajian komunikasi jualan menunjukkan majoriti urusan hanya selesai selepas sapaan susulan ke-5, tapi hampir separuh penjual berhenti selepas sekali cuba.\n\nProspek senyap bukan bermakna dia menolak. Kadang dia cuma sibuk dengan kerja dan keluarga.\n\nTukar ayat 'cik jadi ke beli?' kepada pertanyaan tentang masalah yang dia nak selesaikan dulu.\n\n#SirDharma #CaraFollowUp #AdabClosing #TipsSales #UsahawanMalaysia"
+  },
+  {
+    "id": "g1-09-day3-pm2",
+    "grid_pos": 1,
+    "scheduled_at": "2027-01-02T20:30:00+08:00",
+    "pillar": "Soft-Sell (Branding)",
+    "cover_style": "billboard_blue_sky",
+    "asset": "v2_billboard",
+    "kicker": "SIR DHARMA SYAMIM",
+    "hook_top": "POSTING BUKAN BUANG MASA.",
+    "hook_highlight": "IA BINA KEPERCAYAAN.",
+    "sub_tag": "Siapa yang senyap, dia beri ruang pesaing bercakap untuknya.",
+    "fb_points": [
+      [
+        "01",
+        "Orang beli bila mereka perlu",
+        "Hari ini dia mungkin cuma baca, minggu depan bila masalah datang, nama kita yang terlintas."
+      ],
+      [
+        "02",
+        "Konsisten tunjuk kepakaran",
+        "Setiap nota dan tip yang kita kongsi adalah bukti kita faham kerja kita."
+      ],
+      [
+        "03",
+        "Sedia sistem konten & sales",
+        "Bila konten dan cara closing selari, bisnes jalan lebih tenang."
+      ]
+    ],
+    "slides": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "point",
+        "num": "01",
+        "badge": "REALITI DIGITAL",
+        "title": "SIAPA SENYAP, DIA DILUPAKAN",
+        "body": "Bila kita berhenti berkongsi, ruang perhatian pelanggan terus diisi oleh pesaing yang rajin muncul setiap hari.",
+        "note": "Hadir = Diingati."
+      },
+      {
+        "type": "point",
+        "num": "02",
+        "badge": "KESAN KUMPULAN",
+        "title": "SATU POST BINA BATA KEPERCAYAAN",
+        "body": "Mungkin hari ini cuma 10 orang save, tapi 10 orang itulah yang bakal jadi pelanggan setia bulan depan.",
+        "note": "Kualiti + Konsisten."
+      },
+      {
+        "type": "point",
+        "num": "03",
+        "badge": "LANGKAH SETERUSNYA",
+        "title": "SELARIKAN KONTEN & CLOSING",
+        "body": "Konten bawa prospek masuk WhatsApp, adab closing yang tukar mereka jadi pembeli yang puas hati.",
+        "note": "Dua-dua wajib kuat."
+      },
+      {
+        "type": "cta",
+        "title": "NAK BINA SISTEM CLOSING & KONTEN YANG KONSISTEN?",
+        "cta": "Follow @dharmasyamim & DM 'BISNES' untuk bermula."
+      }
+    ],
+    "caption": "Posting konsisten bukan kerja sia-sia, walaupun hari ini belum nampak angka besar.\n\nPelanggan jarang beli pada hari pertama mereka nampak kita. Mereka memerhati cara kita berkongsi, cara kita menjawab, dan keikhlasan kita membantu.\n\nBila tiba masa mereka perlukan solusi, nama yang konsisten muncul itulah yang pertama mereka cari.\n\nFollow @dharmasyamim dan DM 'BISNES' jika anda nak susun sistem jualan yang lebih kemas.\n\n#SirDharma #AdabClosing #PersonalBranding #UsahawanMalaysia"
+  },
+  {
+    "id": "w1-10-day4-am",
+    "scheduled_at": "2027-01-03T09:00:00+08:00",
+    "pillar": "Nilai (Handle Objection)",
+    "cover_style": "bw_founder_editorial",
+    "asset": "founder",
+    "kicker": "HANDLE OBJECTION #01",
+    "hook_top": "PROSPEK CAKAP",
+    "hook_highlight": "'MAHALNYA'?",
+    "sub_tag": "MAHAL MAKSUDNYA BELUM NAMPAK NILAI.",
+    "fb_points": [
+      [
+        "01",
+        "Jangan terus bagi diskaun",
+        "Turunkan harga terlalu cepat buat prospek makin ragu dengan kualiti produk."
+      ],
+      [
+        "02",
+        "Tanya apa yang dibanding",
+        "Kadang dia bandingkan produk premium kita dengan barang biasa di pasaran."
+      ],
+      [
+        "03",
+        "Tunjuk kos kalau tak selesai",
+        "Bantu dia nampak masalah yang selesai jauh lebih besar daripada harganya."
+      ]
+    ],
+    "slides": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "point",
+        "num": "01",
+        "badge": "SALAH REAKSI",
+        "title": "GELABAH TERUS POTONG HARGA",
+        "body": "Bila kita terus bagi diskaun sebaik saja dia kata mahal, dia mula fikir harga asal kita memang sengaja diletak tinggi.",
+        "note": "Tenang dulu."
+      },
+      {
+        "type": "point",
+        "num": "02",
+        "badge": "MAKSUD SEBENAR",
+        "title": "BELUM NAMPAK NILAI",
+        "body": "RM50 terasa mahal kalau dia tak nampak gunanya. RM500 terasa murah bila masalah besar dia betul-betul selesai.",
+        "note": "Nilai kalahkan harga."
+      },
+      {
+        "type": "point",
+        "num": "03",
+        "badge": "SKRIP BALASAN",
+        "title": "GALI PUNCA DENGAN ADAB",
+        "body": "'Faham cik, memang kena fikir bajet dulu. Cuma nak tahu, antara ciri X dan Y tadi, mana yang paling cik perlukan sekarang?'",
+        "note": "Fokus pada solusi."
+      },
+      {
+        "type": "cta",
+        "title": "SIMPAN SKRIP INI SEBELUM BERDEPAN SOALAN HARGA.",
+        "cta": "Komen 'NILAI' atau DM 'BISNES' untuk panduan skrip penuh."
+      }
+    ],
+    "caption": "Bila pelanggan cakap 'mahalnya', ramai penjual terus gelabah dan cepat-cepat bagi diskaun.\n\nSebenarnya, perkataan 'mahal' selalunya cuma bermaksud dia belum nampak nilai sebenar yang dia bakal dapat.\n\nTenang dulu. Bantu dia nampak masalah apa yang selesai bila pilih kita.\n\n#SirDharma #AdabClosing #HandleObjection #TipsSales #UsahawanMalaysia"
+  },
+  {
+    "id": "w1-11-day4-pm1",
+    "scheduled_at": "2027-01-03T14:00:00+08:00",
+    "pillar": "Nilai (Psikologi Pembeli)",
+    "cover_style": "editorial_fade_top",
+    "asset": "phone_coffee",
+    "kicker": "PSIKOLOGI PEMBELI",
+    "hook_top": "KOPI RM15 BERATUR,",
+    "hook_highlight": "PRODUK RM50 SENYAP?",
+    "sub_tag": "manusia percaya dengan mata.",
+    "fb_points": [
+      [
+        "01",
+        "WhatsApp kurang emosi",
+        "Teks panjang tanpa visual buat prospek sukar rasa yakin nak transfer."
+      ],
+      [
+        "02",
+        "Tunjuk gambar & bukti sebenar",
+        "Hantar foto produk jelas + 1 testimoni relevan sebelum sebut harga."
+      ],
+      [
+        "03",
+        "Cipta keyakinan sosial",
+        "Kongsikan cerita pelanggan lain yang ada masalah sama dengannya."
+      ]
+    ],
+    "slides": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "point",
+        "num": "01",
+        "badge": "SEBAB PERTAMA",
+        "title": "MATA PERCAYA DULU",
+        "body": "Dalam WhatsApp ramai sibuk taip 10 perenggan teks tapi lupa hantar gambar sebenar produk dan hasil pengguna.",
+        "note": "Tunjuk, bukan cerita saja."
+      },
+      {
+        "type": "point",
+        "num": "02",
+        "badge": "SEBAB KEDUA",
+        "title": "WHATSAPP TIADA SUASANA",
+        "body": "Di kedai kopi dia nampak orang ramai beratur. Di WhatsApp dia seorang diri — jadi kita kena bawa bukti ke dalam chat.",
+        "note": "Bina rasa selamat."
+      },
+      {
+        "type": "point",
+        "num": "03",
+        "badge": "TINDAKAN MUDAH",
+        "title": "1 GAMBAR + 1 TESTIMONI",
+        "body": "Sebelum beri harga, hantar satu gambar produk yang kemas dan satu tangkap layar maklum balas pelanggan sebenar.",
+        "note": "Terus naik kepercayaan."
+      },
+      {
+        "type": "cta",
+        "title": "KEMASKINI CARA HANTAR INFO DI WHATSAPP HARI INI.",
+        "cta": "Save post ini untuk rujukan team sales anda."
+      }
+    ],
+    "caption": "Pelik kan, kopi RM15 orang sanggup beratur panjang tapi produk RM50 di WhatsApp prospek terus senyap?\n\nPuncanya: manusia percaya dengan mata. Dalam WhatsApp, teks panjang sahaja tak cukup untuk bina emosi dan rasa selamat.\n\nHantar 1 gambar produk yang jelas dan 1 testimoni sebenar sebelum sebut harga.\n\n#SirDharma #PsikologiPembeli #AdabClosing #ClosingWhatsApp"
+  },
+  {
+    "id": "w1-12-day4-pm2",
+    "scheduled_at": "2027-01-03T20:30:00+08:00",
+    "pillar": "Nilai (WhatsApp Closing)",
+    "cover_style": "lime_folders",
+    "asset": "v2_folders",
+    "kicker": "AUTO-REPLY WHATSAPP",
+    "hook_top": "AUTO-REPLY 15 BARIS",
+    "hook_highlight": "BUAT PROSPEK LARI.",
+    "sub_tag": "TERLALU PANJANG • RASA MACAM ROBOT • TERUS BLUETICK",
+    "fb_points": [
+      [
+        "01",
+        "Prospek buka chat nak jawapan",
+        "Dinding teks 15 baris terus buat orang rasa berat nak membaca."
+      ],
+      [
+        "02",
+        "Hadkan 3 baris saja",
+        "Sapa dengan mesra, sahkan apa dia cari, dan tanya 1 soalan mudah."
+      ],
+      [
+        "03",
+        "Biar terasa macam manusia",
+        "Lagi ringkas ayat pembukaan, lagi tinggi kadar prospek membalas."
+      ]
+    ],
+    "slides": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "point",
+        "num": "01",
+        "badge": "KESILAPAN BIASA",
+        "title": "DINDING TEKS PERTAMA",
+        "body": "Baru tekan link WhatsApp, terus keluar 15 baris teks penuh harga, link, dan senarai pakej. Otak terus penat.",
+        "note": "Ringkas itu menang."
+      },
+      {
+        "type": "point",
+        "num": "02",
+        "badge": "FORMULA 3 BARIS",
+        "title": "SAPA + TANYA + RUANG",
+        "body": "'Salam cik, terima kasih PM! Cik nak cari pakej untuk kegunaan sendiri atau untuk keluarga ya?' — cukup 2-3 baris.",
+        "note": "Mudah prospek balas."
+      },
+      {
+        "type": "point",
+        "num": "03",
+        "badge": "KESANNYA",
+        "title": "PERBUALAN DUA HALA",
+        "body": "Bila prospek mula membalas soalan pertama, peluang untuk dia terus berbual sampai closing jauh lebih tinggi.",
+        "note": "Mula dengan ringan."
+      },
+      {
+        "type": "cta",
+        "title": "SEMAK SEMULA AYAT AUTO-REPLY WHATSAPP ANDA MALAM NI.",
+        "cta": "Save nota ini dan pendekkan skrip pembukaan anda."
+      }
+    ],
+    "caption": "Ramai peniaga masih guna auto-reply 15 baris penuh teks panjang setiap kali prospek tekan link WhatsApp.\n\nCuba letak diri kita di tempat pembeli. Baru nak bertanya, terus disambut dinding teks — automatik rasa berat nak balas.\n\nPendekkan kepada 2-3 baris mesra + 1 soalan ringkas.\n\n#SirDharma #TipsWhatsApp #AdabClosing #UsahawanMalaysia"
+  },
+  {
+    "id": "w1-13-day5-am",
+    "scheduled_at": "2027-01-04T09:00:00+08:00",
+    "pillar": "Nilai (Handle Objection)",
+    "cover_style": "bw_laptop",
+    "asset": "laptop",
+    "kicker": "HANDLE OBJECTION #02",
+    "hook_top": "'NANTI SAYA FIKIR DULU'",
+    "hook_highlight": "BUKAN PENOLAKAN.",
+    "sub_tag": "ADA 1 KERAGUAN KECIL YANG BELUM TERJAWAB",
+    "fb_points": [
+      [
+        "01",
+        "Jangan tutup chat awal",
+        "Ayat ini selalunya bermaksud prospek masih kabur pada satu perkara."
+      ],
+      [
+        "02",
+        "Beri ruang dengan tenang",
+        "Tunjukkan kita menghormati masa dia tanpa mendesak."
+      ],
+      [
+        "03",
+        "Tanya soalan lembut",
+        "Tanya bahagian mana yang masih belum jelas supaya senang kita bantu."
+      ]
+    ],
+    "slides": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "point",
+        "num": "01",
+        "badge": "FAHAMI PROSPEK",
+        "title": "DIA TAK CAKAP 'TIDAK'",
+        "body": "Bila prospek balas 'saya fikir dulu ya', dia sebenarnya perlukan kepastian pada harga, kualiti, atau kesesuaian.",
+        "note": "Jangan cepat kecewa."
+      },
+      {
+        "type": "point",
+        "num": "02",
+        "badge": "AYAT BERADAB",
+        "title": "BUKA PINTU SOALAN",
+        "body": "'Boleh cik, ambil masa dulu. Cuma nak pastikan info tadi lengkap — ada bahagian mana yang cik masih ragu?'",
+        "note": "Tenang dan profesional."
+      },
+      {
+        "type": "point",
+        "num": "03",
+        "badge": "FOLLOW-UP",
+        "title": "SAPA SEMULA 48 JAM",
+        "body": "Jika dia masih senyap, sapa semula dua hari kemudian dengan satu tip atau testimoni ringkas berkaitan masalahnya.",
+        "note": "Ingat tanpa memaksa."
+      },
+      {
+        "type": "cta",
+        "title": "SIMPAN SKRIP BALASAN 'FIKIR DULU' INI UNTUK HARI INI.",
+        "cta": "Kongsikan dengan team sales anda pagi ni."
+      }
+    ],
+    "caption": "Bila prospek balas 'nanti saya fikir dulu ya', ramai penjual terus rasa kecewa dan biarkan chat mati.\n\nHakikatnya, ayat itu bukan penolakan mutlak. Selalunya ada satu keraguan kecil yang dia segan nak tanya.\n\nBeri ruang dengan tenang dan buka pintu supaya dia selesa bertanya.\n\n#SirDharma #HandleRejection #AdabClosing #TipsWhatsApp"
+  },
+  {
+    "id": "w1-14-day5-pm1",
+    "scheduled_at": "2027-01-04T14:00:00+08:00",
+    "pillar": "Nilai (Tip AI Bisnes)",
+    "cover_style": "pink_typewriter",
+    "asset": "v2_typewriter",
+    "kicker": "TIP AI BISNES #03",
+    "hook_top": "1 IDEA,",
+    "hook_highlight": "JADI 5 KONTEN.",
+    "sub_tag": "TULIS SEKALI. PECAH BANYAK.",
+    "fb_points": [
+      [
+        "01",
+        "Mula dari soalan pelanggan",
+        "1 soalan lazim di WhatsApp sudah cukup jadi bahan konten seminggu."
+      ],
+      [
+        "02",
+        "Pecahkan ikut format",
+        "1 poster FB, 1 carousel IG, 1 skrip Reel, 1 status WhatsApp, 1 nota team."
+      ],
+      [
+        "03",
+        "Guna AI untuk susun sudut",
+        "Minta AI ubah sudut penyampaian tanpa ubah mesej utama kita."
+      ]
+    ],
+    "slides": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "point",
+        "num": "01",
+        "badge": "MASALAH RAMAI",
+        "title": "PENAT FIKIR IDEA SETIAP HARI",
+        "body": "Punca ramai berhenti posting ialah cuba cipta 30 idea baru setiap bulan, sedangkan 5 masalah utama pelanggan sudah memadai.",
+        "note": "Kerja lebih bijak."
+      },
+      {
+        "type": "point",
+        "num": "02",
+        "badge": "KAEDAH PECAHAN",
+        "title": "1 SOALAN -> 5 SUDUT",
+        "body": "1) Punca masalah. 2) Kesilapan biasa. 3) Skrip jawapan. 4) Kisah sebenar pelanggan. 5) Ringkasan checklist.",
+        "note": "Satu topik, lima post."
+      },
+      {
+        "type": "point",
+        "num": "03",
+        "badge": "BANTUAN AI",
+        "title": "BIAR AI SUSUN RANGKA",
+        "body": "Tulis pengalaman sebenar anda sekali, kemudian minta AI susun draf 5 sudut berbeza ikut bahasa anda sendiri.",
+        "note": "Jimat berjam-jam."
+      },
+      {
+        "type": "cta",
+        "title": "PILIH 1 SOALAN WHATSAPP HARI INI DAN PECAHKAN JADI 5 POST.",
+        "cta": "Save post ini untuk perancangan konten minggu ni."
+      }
+    ],
+    "caption": "Ramai tanya macam mana nak konsisten posting tanpa kering idea setiap hari.\n\nRahsianya: jangan cari 30 idea baharu setiap bulan. Ambil 1 soalan yang prospek paling kerap tanya di WhatsApp, dan pecahkan kepada 5 sudut berbeza.\n\nSave formula ini dan cuba petang ni.\n\n#SirDharma #TipAIBisnes #StrategiKonten #UsahawanMalaysia"
+  },
+  {
+    "id": "w1-15-day5-pm2",
+    "scheduled_at": "2027-01-04T20:30:00+08:00",
+    "pillar": "Trust (Refleksi Bisnes)",
+    "cover_style": "notebook_sticky",
+    "asset": "notebook",
+    "kicker": "DISIPLIN HARIAN",
+    "hook_top": "TAK PERLU SEMANGAT 100%",
+    "hook_highlight": "UNTUK MULA.",
+    "sub_tag": "KAYUH WALAU PENAT.",
+    "fb_points": [
+      [
+        "01",
+        "Mood rajin tak selalu datang",
+        "Kalau tunggu semangat penuh baru buat kerja, banyak hari akan berlalu kosong."
+      ],
+      [
+        "02",
+        "Buat 1 tindakan kecil dulu",
+        "Balas 5 chat tertangguh atau follow-up 3 prospek semalam."
+      ],
+      [
+        "03",
+        "Momentum ikut tindakan",
+        "Bila langkah pertama bermula, semangat akan menyusul kemudian."
+      ]
+    ],
+    "slides": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "point",
+        "num": "01",
+        "badge": "REALITI USAHAWAN",
+        "title": "HARI BERAT ITU NORMAL",
+        "body": "Semua peniaga ada hari rasa penat, jualan perlahan, dan fikiran serabut. Yang membezakan ialah siapa yang tetap bergerak perlahan.",
+        "note": "Tak perlu laju, janji jalan."
+      },
+      {
+        "type": "point",
+        "num": "02",
+        "badge": "LANGKAH 10 MINIT",
+        "title": "KECILKAN SASARAN HARI INI",
+        "body": "Jangan tengok 100 kerja sekaligus. Pilih satu saja: sapa 5 orang, tulis 1 nota, atau kemas 1 skrip.",
+        "note": "Satu langkah pun dikira."
+      },
+      {
+        "type": "point",
+        "num": "03",
+        "badge": "HASIL KONSISTEN",
+        "title": "MENANG JANGKA PANJANG",
+        "body": "Usaha kecil yang dibuat setiap hari jauh lebih kuat daripada usaha besar yang dibuat sebulan sekali.",
+        "note": "Teruskan kayuh."
+      },
+      {
+        "type": "cta",
+        "title": "PILIH SATU TINDAKAN KECIL UNTUK ESOK PAGI SEKARANG.",
+        "cta": "Simpan nota ini bila rasa penat berniaga."
+      }
+    ],
+    "caption": "Kalau hari ini rasa berat nak mula, jangan tunggu sampai mood 100% rajin baru nak bergerak.\n\nSelalunya semangat itu datang selepas kita buat langkah pertama — bukan sebelumnya.\n\nPilih satu tindakan kecil: balas 5 mesej tertangguh atau sapa 3 pelanggan lama.\n\n#SirDharma #DisiplinSales #MindsetUsahawan #UsahawanMalaysia"
+  },
+  {
+    "id": "w1-16-day6-am",
+    "scheduled_at": "2027-01-05T09:00:00+08:00",
+    "pillar": "Nilai (Psikologi Keputusan)",
+    "cover_style": "lime_megaphone",
+    "asset": "v2_megaphone",
+    "kicker": "PSIKOLOGI JUALAN",
+    "hook_top": "TERLALU BANYAK PILIHAN",
+    "hook_highlight": "BUAT PROSPEK BEKU.",
+    "sub_tag": "CADANG 2 PAKEJ SAJA.",
+    "fb_points": [
+      [
+        "01",
+        "Eksperimen 'The Jam Study'",
+        "Bila pilihan terlalu banyak, otak pembeli penat dan akhirnya tak beli langsung."
+      ],
+      [
+        "02",
+        "Tapis ikut keperluan dia",
+        "Jangan hantar 8 variasi serentak; pilih 2 yang paling sesuai dengan situasi dia."
+      ],
+      [
+        "03",
+        "Beri satu cadangan utama",
+        "Nyatakan pakej mana paling ramai pilih supaya mudah dia buat keputusan."
+      ]
+    ],
+    "slides": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "point",
+        "num": "01",
+        "badge": "FUN FACT PSIKOLOGI",
+        "title": "THE JAM STUDY",
+        "body": "Kajian Universiti Columbia dapati meja dengan 6 pilihan jem hasilkan jualan jauh lebih tinggi berbanding meja dengan 24 pilihan.",
+        "note": "Otak suka yang jelas."
+      },
+      {
+        "type": "point",
+        "num": "02",
+        "badge": "DALAM WHATSAPP",
+        "title": "JANGAN LAMBAK 10 PAKEJ",
+        "body": "Bila prospek keliru nak pilih yang mana, jawapan paling selamat dia bagi ialah 'nanti saya tengok dulu ya'.",
+        "note": "Keliru = Tak beli."
+      },
+      {
+        "type": "point",
+        "num": "03",
+        "badge": "CARA BETUL",
+        "title": "PILIHAN A ATAU B SAJA",
+        "body": "Cadangkan dua pakej paling relevan: satu pakej permulaan dan satu pakej paling berbaloi. Keputusan jadi 3x lebih pantas.",
+        "note": "Mudahkan pembeli."
+      },
+      {
+        "type": "cta",
+        "title": "RINGKASKAN PILIHAN PAKEJ ANDA DALAM WHATSAPP HARI INI.",
+        "cta": "Save post ini untuk rujukan skrip jualan anda."
+      }
+    ],
+    "caption": "Fun fact psikologi yang ramai peniaga terlepas pandang: eksperimen 'The Jam Study' buktikan terlalu banyak pilihan buat pembeli beku dan akhirnya tak membeli langsung.\n\nDalam WhatsApp, tapis dulu keperluan prospek dan cadangkan 2 pakej paling sesuai sahaja.\n\n#SirDharma #PsikologiPembeli #TipsSales #AdabClosing"
+  },
+  {
+    "id": "w1-17-day6-pm1",
+    "scheduled_at": "2027-01-05T14:00:00+08:00",
+    "pillar": "Nilai (Layanan Pelanggan)",
+    "cover_style": "bw_phone_coffee",
+    "asset": "phone_coffee",
+    "kicker": "AFTER-SALES",
+    "hook_top": "KERJA KITA TAK TAMAT",
+    "hook_highlight": "LEPAS TERIMA RESIT.",
+    "sub_tag": "1 PELANGGAN PUAS HATI BAWA 5 PELANGGAN BARU.",
+    "fb_points": [
+      [
+        "01",
+        "Tanya khabar bila barang sampai",
+        "Satu mesej ringkas pastikan barang selamat sampai terus naikkan kepercayaan."
+      ],
+      [
+        "02",
+        "Bantu cara guna dengan betul",
+        "Pelanggan yang dapat hasil terbaik akan jadi duta percuma bisnes kita."
+      ],
+      [
+        "03",
+        "Kos iklan RM0 untuk repeat order",
+        "Jaga pelanggan sedia ada jauh lebih jimat daripada cari orang asing setiap hari."
+      ]
+    ],
+    "slides": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "point",
+        "num": "01",
+        "badge": "KESILAPAN RAMAI",
+        "title": "HILANG LEPAS TRANSFER",
+        "body": "Masa nak close bukan main mesra, tapi bila barang dah pos terus senyap. Pelanggan rasa kita cuma nak duit dia saja.",
+        "note": "Hubungan baru bermula."
+      },
+      {
+        "type": "point",
+        "num": "02",
+        "badge": "SAPAAN EMAS",
+        "title": "MESEJ HARI KE-3",
+        "body": "'Salam cik, barang dah sampai dengan selamat ke? Kalau ada soalan cara guna, beritahu saya ya.' — ringkas tapi menyentuh hati.",
+        "note": "Jarang pesaing buat."
+      },
+      {
+        "type": "point",
+        "num": "03",
+        "badge": "KESAN BERGANDA",
+        "title": "IKLAN PALING KUAT",
+        "body": "Cerita baik daripada pelanggan yang puas hati jauh lebih dipercayai orang berbanding iklan berbayar.",
+        "note": "Repeat & referral."
+      },
+      {
+        "type": "cta",
+        "title": "SAPA 3 PELANGGAN YANG BELI MINGGU LEPAS PETANG NI.",
+        "cta": "Save nota ini dan jadikan SOP tetap team anda."
+      }
+    ],
+    "caption": "Iklan paling kuat bukanlah iklan berbayar, tapi cerita baik daripada pelanggan yang betul-betul puas hati dengan layanan kita.\n\nKerja kita bukan tamat sebaik sahaja resit bayaran diterima. Tanya khabar bila barang sampai dan bantu kalau mereka ada soalan.\n\n#SirDharma #PelangganSetia #AdabClosing #BisnesMalaysia"
+  },
+  {
+    "id": "w1-18-day6-pm2",
+    "scheduled_at": "2027-01-05T20:30:00+08:00",
+    "pillar": "Soft-Sell (Team Sales)",
+    "cover_style": "billboard_blue_sky",
+    "asset": "v2_billboard",
+    "kicker": "SISTEM TEAM SALES",
+    "hook_top": "PRODUK BAGUS",
+    "hook_highlight": "TAPI SALES PERLAHAN?",
+    "sub_tag": "Semak semula cara team menyantuni prospek di WhatsApp.",
+    "fb_points": [
+      [
+        "01",
+        "Iklan bawa leads, skrip bawa sales",
+        "Leads mahal jadi sia-sia kalau balasan WhatsApp masih tergesa-gesa."
+      ],
+      [
+        "02",
+        "Seragamkan adab closing",
+        "Pastikan setiap staf tahu susunan soalan dari salam pertama hingga follow-up."
+      ],
+      [
+        "03",
+        "Bina rangka yang boleh diulang",
+        "Bila sistem jelas, hasil jualan tak bergantung pada seorang top sales saja."
+      ]
+    ],
+    "slides": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "point",
+        "num": "01",
+        "badge": "PUNCA BOCOR",
+        "title": "LEADS MASUK, TAPI TAK LEKAT",
+        "body": "Ramai founder tambah bajet iklan bila jualan jatuh, padahal kebocoran terbesar berlaku di dalam perbualan WhatsApp.",
+        "note": "Tampal kebocoran dulu."
+      },
+      {
+        "type": "point",
+        "num": "02",
+        "badge": "SOLUSI SISTEMATIK",
+        "title": "SATU FRAMEWORK UNTUK SEMUA",
+        "body": "Bila seluruh team guna rangka adab closing yang sama, staf baru pun boleh belajar dan capai hasil lebih cepat.",
+        "note": "Boleh diulang & dipantau."
+      },
+      {
+        "type": "point",
+        "num": "03",
+        "badge": "HASIL SEBENAR",
+        "title": "JUALAN TENANG & KONSISTEN",
+        "body": "Team tak tertekan, prospek rasa dihormati, dan kadar closing meningkat tanpa perlu perang harga.",
+        "note": "Adab + Sistem."
+      },
+      {
+        "type": "cta",
+        "title": "NAK SUSUN SKRIP & SISTEM CLOSING UNTUK TEAM SALES ANDA?",
+        "cta": "DM 'BISNES' sekarang untuk info lanjut."
+      }
+    ],
+    "caption": "Ramai founder ada produk yang sangat berkualiti dan iklan jalan setiap hari, tapi hairan kenapa jualan masih tersekat.\n\nSelalunya kebocoran terbesar bukan pada iklan — tapi pada cara perbualan diuruskan di dalam WhatsApp.\n\nNak susun skrip dan sistem adab closing yang kemas untuk team anda? DM 'BISNES' sekarang.\n\n#SirDharma #StrategiBisnes #TeamSales #AdabClosing"
+  },
+  {
+    "id": "w1-19-day7-am",
+    "scheduled_at": "2027-01-06T09:00:00+08:00",
+    "pillar": "Nilai (Komunikasi)",
+    "cover_style": "bw_laptop",
+    "asset": "laptop",
+    "kicker": "ADAB KOMUNIKASI",
+    "hook_top": "BALAS MESEJ PEDAS",
+    "hook_highlight": "JANGAN IKUT EMOSI.",
+    "sub_tag": "PAUSE 5 MINIT. BACA SEMULA. BALAS DENGAN TENANG.",
+    "fb_points": [
+      [
+        "01",
+        "Jangan balas masa marah",
+        "Satu balasan emosional boleh rosakkan reputasi yang dibina bertahun-tahun."
+      ],
+      [
+        "02",
+        "Asingkan nada dengan isu",
+        "Fokus selesaikan masalah pelanggan, bukan menang bertekak."
+      ],
+      [
+        "03",
+        "Adab meredakan ketegangan",
+        "Pelanggan yang marah sering bertukar jadi paling setia bila dilayan dengan matang."
+      ]
+    ],
+    "slides": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "point",
+        "num": "01",
+        "badge": "UJIAN PENIAGA",
+        "title": "MESEJ PEDAS DI TENGAH MINGGU",
+        "body": "Bila kepala tengah penat dan masuk mesej yang menuduh atau kasar, memang laju jari nak membalas balik.",
+        "note": "Letak telefon 5 minit."
+      },
+      {
+        "type": "point",
+        "num": "02",
+        "badge": "PRINSIP MATANG",
+        "title": "MENANG HATI, BUKAN HUJAH",
+        "body": "Dalam bisnes, menang bertekak tapi hilang pelanggan dan maruah bukan kemenangan. Fokus pada penyelesaian.",
+        "note": "Tahan ego sekejap."
+      },
+      {
+        "type": "point",
+        "num": "03",
+        "badge": "BALASAN TENANG",
+        "title": "AKUI + SEMAK + SELESAI",
+        "body": "'Terima kasih maklumkan cik, saya faham perasaan cik. Beri saya 10 minit semak perkara ini dan saya bantu selesaikan segera.'",
+        "note": "Terus sejuk keadaan."
+      },
+      {
+        "type": "cta",
+        "title": "SIMPAN FORMULA 3 LANGKAH INI UNTUK TEAM CUSTOMER SERVICE ANDA.",
+        "cta": "Save & kongsikan dengan rakan bisnes hari ni."
+      }
+    ],
+    "caption": "Tengah minggu kepala tengah penat, tiba-tiba masuk mesej pelanggan yang bunyinya pedas dan mencabar kesabaran.\n\nLetak telefon 5 minit dulu. Dalam bisnes, kita nak menang hati dan selesaikan masalah — bukan menang bertekak.\n\n#SirDharma #AdabKomunikasi #LayananPelanggan #UsahawanMalaysia"
+  },
+  {
+    "id": "w1-20-day7-pm1",
+    "scheduled_at": "2027-01-06T14:00:00+08:00",
+    "pillar": "Trust (Cerita & Autoriti)",
+    "cover_style": "editorial_fade_top",
+    "asset": "team",
+    "kicker": "CERITA & PENGARUH",
+    "hook_top": "ORANG LUPA STATISTIK,",
+    "hook_highlight": "TAPI INGAT CERITA.",
+    "sub_tag": "kongsi pengalaman sebenar.",
+    "fb_points": [
+      [
+        "01",
+        "Fakta buat orang faham",
+        "Cerita sebenar buat orang rasa dekat dan percaya."
+      ],
+      [
+        "02",
+        "Cerita proses, bukan hasil saja",
+        "Kongsikan cabaran kecil yang anda lalui semasa membantu pelanggan."
+      ],
+      [
+        "03",
+        "Satu cerita = satu pengajaran",
+        "Tutup setiap cerita dengan satu tip praktikal yang pembaca boleh terus guna."
+      ]
+    ],
+    "slides": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "point",
+        "num": "01",
+        "badge": "KUASA CERITA",
+        "title": "70% FAKTA CEPAT DILUPA",
+        "body": "Cuba ingat balik ceramah terakhir yang anda dengar — anda mungkin lupa statistiknya, tapi anda masih ingat ceritanya.",
+        "note": "Otak simpan cerita."
+      },
+      {
+        "type": "point",
+        "num": "02",
+        "badge": "BAHAN TERDEKAT",
+        "title": "AMBIL DARI KERJA HARIAN",
+        "body": "Perbualan sebenar dengan pelanggan, kesilapan kecil yang dibaiki, atau rutin pagi team — semua itu cerita yang mahal.",
+        "note": "Tak perlu reka-reka."
+      },
+      {
+        "type": "point",
+        "num": "03",
+        "badge": "STRUKTUR RINGKAS",
+        "title": "SITUASI -> PELAJARAN -> TIP",
+        "body": "Ceritakan situasi dalam 2 baris, kongsikan apa yang berlaku, dan akhiri dengan 1 nota yang boleh pembaca simpan.",
+        "note": "Ringkas tapi melekat."
+      },
+      {
+        "type": "cta",
+        "title": "KONGSI SATU CERITA SEBENAR BISNES ANDA MINGGU INI.",
+        "cta": "Save nota ini untuk rujukan tulis konten."
+      }
+    ],
+    "caption": "Cuba ingat balik pembentangan terakhir yang anda dengar. Kemungkinan besar anda lupa 70% statistik atas slaid, tapi anda masih ingat satu cerita yang menyentuh hati.\n\nDalam konten bisnes pun sama: fakta buat orang faham, cerita sebenar buat orang percaya.\n\n#SirDharma #StorytellingBisnes #PersonalBranding #UsahawanMalaysia"
+  },
+  {
+    "id": "w1-21-day7-pm2",
+    "scheduled_at": "2027-01-06T20:30:00+08:00",
+    "pillar": "Soft-Sell (Penutup Minggu)",
+    "cover_style": "pink_typewriter",
+    "asset": "v2_typewriter",
+    "kicker": "PENUTUP MINGGU #01",
+    "hook_top": "BISNES TENANG,",
+    "hook_highlight": "REZEKI LAPANG.",
+    "sub_tag": "ADAB. SISTEM. KONSISTEN.",
+    "fb_points": [
+      [
+        "01",
+        "Semak aktiviti minggu ini",
+        "Berapa ramai prospek disapa, difollow-up, dan dibantu dengan ikhlas?"
+      ],
+      [
+        "02",
+        "Susun 3 fokus minggu depan",
+        "Kurangkan perkara serabut, fokus pada skrip, konten, dan jaga pelanggan lama."
+      ],
+      [
+        "03",
+        "Bina sistem bersama",
+        "Jika mahu bimbingan susun skrip closing & team sales, DM 'BISNES' sekarang."
+      ]
+    ],
+    "slides": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "point",
+        "num": "01",
+        "badge": "SEMAKAN MINGGUAN",
+        "title": "SEBELUM MASUK MINGGU BARU",
+        "body": "Luangkan 15 minit malam ini semak apa yang menjadi minggu ini dan satu perkara kecil yang boleh dibaiki minggu depan.",
+        "note": "Jelas = Tenang."
+      },
+      {
+        "type": "point",
+        "num": "02",
+        "badge": "3 FOKUS UTAMA",
+        "title": "KONTEN + SAPAAN + FOLLOW-UP",
+        "body": "Bila tiga tiang asas ini berjalan setiap hari tanpa culas, jualan tak lagi bergantung pada nasib semata-mata.",
+        "note": "Asas yang kukuh."
+      },
+      {
+        "type": "point",
+        "num": "03",
+        "badge": "JEMPUTAN",
+        "title": "NAK RANGKA LENGKAP?",
+        "body": "Kami bantu founder dan team sales bina skrip WhatsApp dan adab closing yang lebih tersusun serta berkesan.",
+        "note": "Sedia membantu."
+      },
+      {
+        "type": "cta",
+        "title": "NAK MULAKAN MINGGU DEPAN DENGAN SISTEM CLOSING YANG KEMAS?",
+        "cta": "DM 'BISNES' sekarang & follow @dharmasyamim."
+      }
+    ],
+    "caption": "Sepanjang minggu ini kita dah kongsikan 21 nota tentang adab closing, psikologi pembeli, tip AI praktikal, dan pengurusan team sales.\n\nLuangkan 15 minit malam ini susun 3 fokus utama untuk minggu depan.\n\nJika tuan-puan nak susun sistem dan skrip closing untuk diri sendiri atau team, DM 'BISNES' sekarang.\n\n#SirDharma #AdabClosing #StrategiBisnes #UsahawanMalaysia"
+  }
+]
