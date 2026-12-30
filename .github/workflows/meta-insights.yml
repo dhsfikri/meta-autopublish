@@ -1,0 +1,42 @@
+name: Meta Insights (FB Page + IG)
+
+on:
+  workflow_dispatch:
+    inputs:
+      brand:
+        description: "Nama folder jenama dalam brands/"
+        required: true
+        default: "sir-dharma-syamim"
+      limit:
+        description: "Jumlah post lepas untuk ditarik"
+        required: false
+        default: "50"
+
+jobs:
+  insights:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Pull Meta Insights
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+        run: |
+          BRAND="${{ github.event.inputs.brand || 'sir-dharma-syamim' }}"
+          LIMIT="${{ github.event.inputs.limit || '50' }}"
+          python scripts/meta_client.py learn --brand "$BRAND" --limit "$LIMIT" --samples 0
+          python scripts/meta_analyze.py "brands/$BRAND/discovery/brand_discovery.json"
+
+      - name: Upload discovery JSON artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: meta-insights-${{ github.event.inputs.brand || 'sir-dharma-syamim' }}
+          path: brands/${{ github.event.inputs.brand || 'sir-dharma-syamim' }}/discovery/brand_discovery.json
+          retention-days: 14
