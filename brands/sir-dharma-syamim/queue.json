@@ -1539,7 +1539,7 @@
     {
       "id": "2027w1-01-g1-01-day1-am",
       "scheduled_at": "2026-12-31T09:00:00+08:00",
-      "status": "pending",
+      "status": "published",
       "format": "carousel",
       "pillar": "Nilai (WhatsApp Closing)",
       "theme": "mixed_media_v5",
@@ -1562,7 +1562,24 @@
       "fb_image_urls": [
         "https://raw.githubusercontent.com/dhsfikri/meta-autopublish/main/brands/sir-dharma-syamim/campaigns/2027-01-week1/g1-01-day1-am/fb_poster.jpg"
       ],
-      "story_url": "https://raw.githubusercontent.com/dhsfikri/meta-autopublish/main/brands/sir-dharma-syamim/campaigns/2027-01-week1/g1-01-day1-am/story_9x16.jpg"
+      "story_url": "https://raw.githubusercontent.com/dhsfikri/meta-autopublish/main/brands/sir-dharma-syamim/campaigns/2027-01-week1/g1-01-day1-am/story_9x16.jpg",
+      "published_at": "2026-12-31T11:00:31+08:00",
+      "meta_result": {
+        "facebook": {
+          "id": "1774846077985218",
+          "post_id": "111701606844448_1774846097985216"
+        },
+        "instagram": {
+          "id": "18126861902617219"
+        },
+        "facebook_story": {
+          "success": true,
+          "post_id": "1172824252004020"
+        },
+        "instagram_story": {
+          "id": "17891277645502440"
+        }
+      }
     },
     {
       "id": "2027w1-02-g1-02-day1-pm1",
