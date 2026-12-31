@@ -1629,7 +1629,7 @@
     {
       "id": "2027w1-03-g1-03-day1-pm2",
       "scheduled_at": "2026-12-31T20:30:00+08:00",
-      "status": "pending",
+      "status": "published",
       "format": "carousel",
       "pillar": "Trust (Refleksi Bisnes)",
       "theme": "mixed_media_v5",
@@ -1652,7 +1652,24 @@
       "fb_image_urls": [
         "https://raw.githubusercontent.com/dhsfikri/meta-autopublish/main/brands/sir-dharma-syamim/campaigns/2027-01-week1/g1-03-day1-pm2/fb_poster.jpg"
       ],
-      "story_url": "https://raw.githubusercontent.com/dhsfikri/meta-autopublish/main/brands/sir-dharma-syamim/campaigns/2027-01-week1/g1-03-day1-pm2/story_9x16.jpg"
+      "story_url": "https://raw.githubusercontent.com/dhsfikri/meta-autopublish/main/brands/sir-dharma-syamim/campaigns/2027-01-week1/g1-03-day1-pm2/story_9x16.jpg",
+      "published_at": "2027-01-01T02:37:33+08:00",
+      "meta_result": {
+        "facebook": {
+          "id": "1775727561230403",
+          "post_id": "111701606844448_1775727587897067"
+        },
+        "instagram": {
+          "id": "18129089990068557"
+        },
+        "facebook_story": {
+          "success": true,
+          "post_id": "1860670888205099"
+        },
+        "instagram_story": {
+          "id": "18116844038255100"
+        }
+      }
     },
     {
       "id": "2027w1-04-g1-04-day2-am",
