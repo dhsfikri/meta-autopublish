@@ -1674,7 +1674,7 @@
     {
       "id": "2027w1-04-g1-04-day2-am",
       "scheduled_at": "2027-01-01T09:00:00+08:00",
-      "status": "pending",
+      "status": "published",
       "format": "carousel",
       "pillar": "Nilai (Psikologi Komunikasi)",
       "theme": "mixed_media_v5",
@@ -1697,12 +1697,29 @@
       "fb_image_urls": [
         "https://raw.githubusercontent.com/dhsfikri/meta-autopublish/main/brands/sir-dharma-syamim/campaigns/2027-01-week1/g1-04-day2-am/fb_poster.jpg"
       ],
-      "story_url": "https://raw.githubusercontent.com/dhsfikri/meta-autopublish/main/brands/sir-dharma-syamim/campaigns/2027-01-week1/g1-04-day2-am/story_9x16.jpg"
+      "story_url": "https://raw.githubusercontent.com/dhsfikri/meta-autopublish/main/brands/sir-dharma-syamim/campaigns/2027-01-week1/g1-04-day2-am/story_9x16.jpg",
+      "published_at": "2027-01-01T15:33:41+08:00",
+      "meta_result": {
+        "facebook": {
+          "id": "1776451454491347",
+          "post_id": "111701606844448_1776451477824678"
+        },
+        "instagram": {
+          "id": "18114182417191016"
+        },
+        "facebook_story": {
+          "success": true,
+          "post_id": "1532045812472267"
+        },
+        "instagram_story": {
+          "id": "18125513771067065"
+        }
+      }
     },
     {
       "id": "2027w1-05-g1-05-day2-pm1",
       "scheduled_at": "2027-01-01T14:00:00+08:00",
-      "status": "pending",
+      "status": "published",
       "format": "carousel",
       "pillar": "Soft-Sell (Framework)",
       "theme": "mixed_media_v5",
@@ -1725,7 +1742,24 @@
       "fb_image_urls": [
         "https://raw.githubusercontent.com/dhsfikri/meta-autopublish/main/brands/sir-dharma-syamim/campaigns/2027-01-week1/g1-05-day2-pm1/fb_poster.jpg"
       ],
-      "story_url": "https://raw.githubusercontent.com/dhsfikri/meta-autopublish/main/brands/sir-dharma-syamim/campaigns/2027-01-week1/g1-05-day2-pm1/story_9x16.jpg"
+      "story_url": "https://raw.githubusercontent.com/dhsfikri/meta-autopublish/main/brands/sir-dharma-syamim/campaigns/2027-01-week1/g1-05-day2-pm1/story_9x16.jpg",
+      "published_at": "2027-01-01T15:34:31+08:00",
+      "meta_result": {
+        "facebook": {
+          "id": "1776452107824615",
+          "post_id": "111701606844448_1776452137824612"
+        },
+        "instagram": {
+          "id": "18074664125787127"
+        },
+        "facebook_story": {
+          "success": true,
+          "post_id": "2563839110790854"
+        },
+        "instagram_story": {
+          "id": "18124088089787727"
+        }
+      }
     },
     {
       "id": "2027w1-06-g1-06-day2-pm2",
