@@ -1764,7 +1764,7 @@
     {
       "id": "2027w1-06-g1-06-day2-pm2",
       "scheduled_at": "2027-01-01T20:30:00+08:00",
-      "status": "pending",
+      "status": "published",
       "format": "carousel",
       "pillar": "Nilai (Team Sales)",
       "theme": "mixed_media_v5",
@@ -1787,7 +1787,24 @@
       "fb_image_urls": [
         "https://raw.githubusercontent.com/dhsfikri/meta-autopublish/main/brands/sir-dharma-syamim/campaigns/2027-01-week1/g1-06-day2-pm2/fb_poster.jpg"
       ],
-      "story_url": "https://raw.githubusercontent.com/dhsfikri/meta-autopublish/main/brands/sir-dharma-syamim/campaigns/2027-01-week1/g1-06-day2-pm2/story_9x16.jpg"
+      "story_url": "https://raw.githubusercontent.com/dhsfikri/meta-autopublish/main/brands/sir-dharma-syamim/campaigns/2027-01-week1/g1-06-day2-pm2/story_9x16.jpg",
+      "published_at": "2027-01-02T00:01:28+08:00",
+      "meta_result": {
+        "facebook": {
+          "id": "1776967044439788",
+          "post_id": "111701606844448_1776967091106450"
+        },
+        "instagram": {
+          "id": "18105115997656012"
+        },
+        "facebook_story": {
+          "success": true,
+          "post_id": "1231234439260328"
+        },
+        "instagram_story": {
+          "id": "17985389805141533"
+        }
+      }
     },
     {
       "id": "2027w1-07-g1-07-day3-am",
