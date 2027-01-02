@@ -1809,7 +1809,7 @@
     {
       "id": "2027w1-07-g1-07-day3-am",
       "scheduled_at": "2027-01-02T09:00:00+08:00",
-      "status": "pending",
+      "status": "published",
       "format": "carousel",
       "pillar": "Nilai (Tip AI Editor)",
       "theme": "mixed_media_v5",
@@ -1832,7 +1832,24 @@
       "fb_image_urls": [
         "https://raw.githubusercontent.com/dhsfikri/meta-autopublish/main/brands/sir-dharma-syamim/campaigns/2027-01-week1/g1-07-day3-am/fb_poster.jpg"
       ],
-      "story_url": "https://raw.githubusercontent.com/dhsfikri/meta-autopublish/main/brands/sir-dharma-syamim/campaigns/2027-01-week1/g1-07-day3-am/story_9x16.jpg"
+      "story_url": "https://raw.githubusercontent.com/dhsfikri/meta-autopublish/main/brands/sir-dharma-syamim/campaigns/2027-01-week1/g1-07-day3-am/story_9x16.jpg",
+      "published_at": "2027-01-02T10:53:57+08:00",
+      "meta_result": {
+        "facebook": {
+          "id": "1777447754391717",
+          "post_id": "111701606844448_1777447821058377"
+        },
+        "instagram": {
+          "id": "18006300588047684"
+        },
+        "facebook_story": {
+          "success": true,
+          "post_id": "1394260726051238"
+        },
+        "instagram_story": {
+          "id": "18121928600605091"
+        }
+      }
     },
     {
       "id": "2027w1-08-g1-08-day3-pm1",
