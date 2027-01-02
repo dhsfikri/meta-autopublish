@@ -1899,7 +1899,7 @@
     {
       "id": "2027w1-09-g1-09-day3-pm2",
       "scheduled_at": "2027-01-02T20:30:00+08:00",
-      "status": "pending",
+      "status": "published",
       "format": "carousel",
       "pillar": "Soft-Sell (Branding)",
       "theme": "mixed_media_v5",
@@ -1922,7 +1922,24 @@
       "fb_image_urls": [
         "https://raw.githubusercontent.com/dhsfikri/meta-autopublish/main/brands/sir-dharma-syamim/campaigns/2027-01-week1/g1-09-day3-pm2/fb_poster.jpg"
       ],
-      "story_url": "https://raw.githubusercontent.com/dhsfikri/meta-autopublish/main/brands/sir-dharma-syamim/campaigns/2027-01-week1/g1-09-day3-pm2/story_9x16.jpg"
+      "story_url": "https://raw.githubusercontent.com/dhsfikri/meta-autopublish/main/brands/sir-dharma-syamim/campaigns/2027-01-week1/g1-09-day3-pm2/story_9x16.jpg",
+      "published_at": "2027-01-03T01:03:45+08:00",
+      "meta_result": {
+        "facebook": {
+          "id": "1778125834323909",
+          "post_id": "111701606844448_1778125854323907"
+        },
+        "instagram": {
+          "id": "17987775924128800"
+        },
+        "facebook_story": {
+          "success": true,
+          "post_id": "2011950179782137"
+        },
+        "instagram_story": {
+          "id": "17924013864602831"
+        }
+      }
     },
     {
       "id": "2027w1-10-w1-10-day4-am",
